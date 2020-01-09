@@ -13,7 +13,7 @@ __TOC__
 
 == Journal Entries ==
 * [[ Plagiarism | https://github.com/bcb420-2020/student_Kevinpen/wiki/Plagiarism]] 
-* [[ Docker installation and imgage creation| https://github.com/bcb420-2020/student_Kevinpen/wiki/Docker ]]
+* [[ Docker installation and image creation| https://github.com/bcb420-2020/student_Kevinpen/wiki/Docker ]]
 * Journal Entry 3
 * Journal Entry 4 
 
