@@ -8,7 +8,7 @@ __TOC__
 * '''Name''': Gang Peng
 * '''Year''': 4th Year
 * '''Major''': Bioinformatics, statistics 
-* '''Github Handle''': kevinpen
+* '''Github Handle''': Kevinpen
 * '''Course Repo''': [[link |https://github.com/bcb420-2020/student_Kevinpen|]]
 
 == Journal Entries ==
