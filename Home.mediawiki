@@ -9,7 +9,7 @@ __TOC__
 * '''Year''': 4th Year
 * '''Major''': Bioinformatics, statistics 
 * '''Github Handle''': Kevinpen
-* '''Course Repo''': [[link |https://github.com/bcb420-2020/student_Kevinpen|]]
+* '''Course Repo''': [[link to Kevinpen Course Repo|https://github.com/bcb420-2020/student_Kevinpen|]]
 
 == Journal Entries ==
 * [[ Plagiarism | https://github.com/bcb420-2020/student_Kevinpen/wiki/Plagiarism]] 
