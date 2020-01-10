@@ -82,6 +82,14 @@ Suceed:
                      NAMES
  18550d18eb78        bioconductor/release_core2   "/init"                  3 minutes ago       Created 
 
+6. Github group repo added by submit issue and accept invitation 
+
+7. My Wiki home page created
+* From what I see MediaWiki seems like can’t display or upload image, this will be an issue later on as we must have some images to show in our journal
+* Markdown edit mode can insert and show external image( that I pushed to my repo), this is nice but the code display format is ugly( can be solved). Later on I may switch to markdown.
+
+8. Added my wiki and repo link to student wiki page.
+
 ==Conclusion and outlook==
 *There are many situations that docker can be used, basically it's similar to virtual machine but with the same kernel as the host machine
 *The basic operation is simple but to use in different ocassions( like cloud deployment), it worth spending more time later to look into more details
