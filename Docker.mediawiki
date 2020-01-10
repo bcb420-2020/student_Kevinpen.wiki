@@ -8,9 +8,19 @@ __TOC__
 *ee
 *ee
 ==Progress==
-#r
-#f
+# Docker installation: tried:
+ 
+ sudo apt-get install docker-ce docker-ce-cli containerd.io
+
+But:
+ Package docker-ce is not available
+# Used this and works:
+ sudo apt-get install docker.io
+
+Information comes from: https://www.osetc.com/en/how-to-install-and-use-docker-on-ubuntu-16-04-18-04-linux.html
 ==Conclusion and outlook==
 
 ==Notes and References==
-
+# Docker ducumentations: [https://docs.docker.com/engine/reference/commandline/container_create/]
+# Tutorial : [https://stackify.com/docker-tutorial/]
+# Another tutorial: [https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-engine---community-1]
