@@ -83,8 +83,8 @@ Suceed:
  18550d18eb78        bioconductor/release_core2   "/init"                  3 minutes ago       Created 
 
 ==Conclusion and outlook==
-*There many situaltions that docker can be used, basiclly it similar to virtual machine but with the same kernel as the host machine
-*The basic operation is simple but for use in different ocassions( like cloud deployment), it worth spend more time later to look into more details
+*There many situations that docker can be used, basically it's similar to virtual machine but with the same kernel as the host machine
+*The basic operation is simple but to use in different ocassions( like cloud deployment), it worth spending more time later to look into more details
 
 ==Notes and References==
 # Docker ducumentations: [https://docs.docker.com/engine/reference/commandline/container_create/]
