@@ -8,16 +8,59 @@ __TOC__
 *ee
 *ee
 ==Progress==
-# Docker installation: tried:
- 
+1. Docker installation: 
+* My system is Ubuntu 18.04.3 LTS, so I need a version of docker for this system. 
+* Tried: 
  sudo apt-get install docker-ce docker-ce-cli containerd.io
-
 But:
  Package docker-ce is not available
-# Used this and works:
+* Used this and works:
  sudo apt-get install docker.io
-
 Information comes from: https://www.osetc.com/en/how-to-install-and-use-docker-on-ubuntu-16-04-18-04-linux.html
+
+2. Play with docker a bit:
+* Hello world:
+ sudo docker run hello-world
+Suceed:
+ Hello from Docker!
+"This message shows that your installation appears to be working correctly".
+
+ sudo docker version
+ Client:
+ Version:           18.09.7
+ API version:       1.39
+ Go version:        go1.10.1
+
+* List the containers on my system:
+  sudo docker ps -a 
+ CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                      
+ PORTS               NAMES
+ 88044050a9c1        hello-world         "/hello"            13 minutes ago      Exited (0) 13 minutes ago                       clever_williamso
+
+* Create another instance of image:
+ CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                      
+ PORTS               NAMES
+ 8056b25c58c9        hello-world         "/hello"            19 seconds ago      Exited (0) 16 seconds ago                       
+ fervent_lichterman
+ 88044050a9c1        hello-world         "/hello"            16 minutes ago      Exited (0) 16 minutes ago                       clever_williamson
+
+3. More playing with docker:
+ sudo docker pull busybox
+ Status: Downloaded newer image for busybox:latest
+
+ sudo docker run busybox echo "hello from busybox"
+ hello from busybox
+
+4. Create a new image
+* Usual precess of create image: first create Dockerfile, then use "docker build" command that use Dockerfile to build image, the dependency is specified in requirements.txt, which is used by Dockerfile to specify the dependency. In this task the dockerfile is given.
+
+*Created an image named 420, using dockerfile from https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile
+ sudo docker build -t 420 .
+(The last . easily forgotten)
+
+Running used surprisingly long time because downdloaded large packages as specified in the Dockerfile.
+
+
 ==Conclusion and outlook==
 
 ==Notes and References==
