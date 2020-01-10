@@ -20,4 +20,9 @@ __TOC__
 == Insights ==
 
 
+ > library(jsonlite)
+ > source("makeProteinDB.R")
+
+
+{{CC-BY}}
 
