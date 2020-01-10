@@ -52,13 +52,26 @@ Suceed:
  hello from busybox
 
 4. Create a new image
-* Usual precess of create image: first create Dockerfile, then use "docker build" command that use Dockerfile to build image, the dependency is specified in requirements.txt, which is used by Dockerfile to specify the dependency. In this task the dockerfile is given.
+* Usual precess of create image: first create Dockerfile, then use "docker build" command that use Dockerfile to build image, the dependency is specified in requirements.txt, which is used by Dockerfile to specify the dependency. 
+*In this task the dockerfile is given. The dockerfile should be placed in the same directory when use docker build in the terminal.
 
 *Created an image named 420, using dockerfile from https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile
  sudo docker build -t 420 .
 (The last . easily forgotten)
 
-Running used surprisingly long time because downdloaded large packages as specified in the Dockerfile.
+*Running used surprisingly long time because downdloaded large packages as specified in the Dockerfile.
+*Some package installation has non-zero exit status, like TCGAbiolinks.
+*But the image has successively built:
+ sudo docker images
+
+ REPOSITORY                   TAG                 IMAGE ID            CREATED             SIZE
+ catnip                       latest              a3e3f82b581a        3 hours ago         943MB
+ python                       3                   1f88553e8143        6 days ago          933MB
+ busybox                      latest              6d5fcfe5ff17        2 weeks ago         1.22MB
+ bioconductor/release_core2   R3.6.0_Bioc3.9      e5eb471161f4        8 months ago        2.16GB
+ hello-world                  latest              fce289e99eb9        12 months ago       1.84kB
+ prakhar1989/static-site      latest              f01030e1dcf3        4 years ago         134MB
+
 
 
 ==Conclusion and outlook==
