@@ -76,6 +76,11 @@ Suceed:
 
 5. Create a container using the newly created image
  sudo docker container create --name ct420 bioconductor/release_core2
+* Check:
+ sudo docker ps -a 
+ CONTAINER ID        IMAGE                        COMMAND                  CREATED             STATUS                         
+                     NAMES
+ 18550d18eb78        bioconductor/release_core2   "/init"                  3 minutes ago       Created 
 
 ==Conclusion and outlook==
 *There many situaltions that docker can be used, basiclly it similar to virtual machine but with the same kernel as the host machine
