@@ -8,6 +8,7 @@ __TOC__
 * '''Name''': Gang Peng
 * '''Year''': 4th Year
 * '''Major''': Bioinformatics, statistics 
+* '''Contact''': kevin.peng@email.utoronto.ca
 * '''Github Handle''': Kevinpen
 * '''Course Repo''': [[link to Kevinpen Course Repo|https://github.com/bcb420-2020/student_Kevinpen|]]
 
