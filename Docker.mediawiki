@@ -5,8 +5,10 @@ __TOC__
 {{Vspace}}
 
 ==Objective==
-*ee
-*ee
+*Follow the "Initial set up" task
+*Install docker
+*Create a new image
+*Create a container
 ==Progress==
 1. Docker installation: 
 * My system is Ubuntu 18.04.3 LTS, so I need a version of docker for this system. 
@@ -72,9 +74,12 @@ Suceed:
  hello-world                  latest              fce289e99eb9        12 months ago       1.84kB
  prakhar1989/static-site      latest              f01030e1dcf3        4 years ago         134MB
 
-
+5. Create a container using the newly created image
+ sudo docker container create --name ct420 bioconductor/release_core2
 
 ==Conclusion and outlook==
+*There many situaltions that docker can be used, basiclly it similar to virtual machine but with the same kernel as the host machine
+*The basic operation is simple but for use in different ocassions( like cloud deployment), it worth spend more time later to look into more details
 
 ==Notes and References==
 # Docker ducumentations: [https://docs.docker.com/engine/reference/commandline/container_create/]
