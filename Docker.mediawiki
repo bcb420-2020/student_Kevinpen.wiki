@@ -63,7 +63,7 @@ Suceed:
 
 *Running used surprisingly long time because downdloaded large packages as specified in the Dockerfile.
 *Some package installation has non-zero exit status, like TCGAbiolinks.
-*But the image has successively built:
+*But the image has successfully built:
  sudo docker images
 
  REPOSITORY                   TAG                 IMAGE ID            CREATED             SIZE
