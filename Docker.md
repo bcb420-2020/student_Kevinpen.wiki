@@ -1,1 +1,5 @@
-![](https://avatars1.githubusercontent.com/u/42042278?s=460&v=4)
+```{r}
+k=1
+k
+```
+
