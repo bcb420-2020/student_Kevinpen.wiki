@@ -15,7 +15,7 @@ __TOC__
 == Journal Entries ==
 * [[ Docker installation and image creation| https://github.com/bcb420-2020/student_Kevinpen/wiki/Docker ]]
 * [[Notes for practice quiz]]
-* Journal Entry 3 
+* [[Assignment 1]]
 
 == Insights ==
 
