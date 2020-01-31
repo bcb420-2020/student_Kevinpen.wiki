@@ -1,0 +1,72 @@
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+==Objective==
+*Complete assignment according to requiements
+*Get familiar with the initial steps of expression analysis, like search in GEO database, download, cleaning, normalize and ditribution visualization of the dataset.
+*Take notice of the details needed in every step, to make sure we have right dataset to build solid base for analysis
+*Make clear the idea behind every step
+*Learn related tools and r packages
+
+==Progress==
+1. Search and choose the dataset that is interesting and satisfy requirements
+*The best tool for searching GEO is GEOmetadb, but also I used web page tools to go around finding something interesting with ipad when not sitting in front of desk.
+*In the lecture we are taught to use GEOmetadb to narrow down our target by put more restrictions(like organism,experiment platform, sumission date)on the data base keywords search, to satisfy our requirements. But for the assignment I also more focused on whether the experiment is intersting or not. So I need put interesting key words on my search
+*I first searched for the key word(FOXO4) because I read an article about how magical its role is, using the follwing query:
+<source lang="rsplus">
+sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+             " gse.submission_date",
+             "FROM",
+             " gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+             " JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+             "WHERE",
+             " gse.submission_date > '2015-01-01' AND",
+             " gse.title LIKE '%FOXO%' AND",
+             " gpl.organism LIKE '%Homo sapiens%' AND",
+             " gpl.title LIKE '%HiSeq%' ",
+             " ORDER BY gse.submission_date DESC",sep=" ")
+
+</source>
+The resulting 23 series looks satisfy requiremet but nothing interesting.
+
+* I changed the searching for gse.title to gse.summary then I found this experiment:Series GSE94395, "Public on Mar 01, 2017,Title Targeted Apoptosis of Senescent Cells Restores Tissue Homeostasis in Response to Chemotoxicity and Aging." It is interesting and all requirements satisfied but I'm a little worried about the methods that was used for pre-treatment of the data. In the GSM description: "Raw reads were aligned to the human hg19 reference genome using the NARWHAL automation software (Brouwer et al., 2012).The analysis of the aligned sequencing dataset was performed with TRAP(Derks et al., 2015)". These seems not very common methods to me. I was trying to avoid possible wierd problem that may affect future analysis.
+
+* Then I found another interesting GSE: GSE109161. Titled" Comparison of transcriptional changes after CD28/CD3z and 4-1BB/CD3z chimeric antigen receptor ligation". It is about new cancer treatment and samples including transicription changes, with good experiment design. I decided to use this series.
+
+2. Data download
+*Download the series used codes in the lecture slide, only download once then I changed the r code in notebook to eval=FALSE for the knitr option.
+
+*The reason that the data is interesting and how it satisfy assgnment requirement recorded in the A1 notebook.
+
+*Supplimentary data downloaded using GEOquery package.
+
+* Tried all kinds of ways to explore and and familiar with the data, for example its data set reflecting experiment design, The first column is "gene name"(sequence fragment name), other 24 columns are the raw counts for 24 samples(3 replicates * 2 time point * 2 samples for CD28/CD3z and control * 2 samples for 4-1BB/CD3z and control). 
+
+*Some gene counts clearly agree with descripiton of experiment results.
+
+3. Map identifier
+
+*I was lucky I don't have to map identifier, as the data set only contain identifier conlumn with HGNC symbols. But for assurance I checked the online HGNC checker, and indeed found more than 3000 rows with identifier not matching HGNC name. I decided to delete these rows from the data as they are not helping for gene expression analysis.
+
+4. Cleaning
+*Agian I found the data in good condition, The data had already summarized or collapsed for each gene, there is no replicate(multiple rows that map to the same symbol) .
+*later when drawing boxplot R claim there are 6901 outliers, but believe these are not really needed to be cleaned, they are not result of technique bias, but actually interesting expression pattern that serve for analysis.
+
+5. Normalization
+* In the paper about this experment data, it stated that the data had already been performed with normalization using edgeR. For verifying and for practice I performed normalization agian using edgeR, and visualize the data distribution after normaliaztion. Indeed from density plot, data before and after normalization are basically the same. So I choose the data before (my) normalization as the result data set.
+
+6. Initial compare of test and control group
+*As the experiment paper claim there are siginificant change for test and control gene expression, I tried to compare the two group. Density plots turn out to be no difference, showing that whole genome expression profile no drastic change, ther diffrence in expression should be specific.
+* Multidimenstional scaling plot on the other hand, showing clear pattern, highlight their difference.
+*Believe latter lecture will provide more tools for analysis.
+
+==Conclusion and outlook==
+*The chosen data set comes from recent experiment using new and popular platform, with high quality design
+*The data treatment already performed with the data used mainstream method, common pipeline, this helps reduce workload for cleaning, normalization etc.
+*Looks like the data set is good choice for future analysis, waiting for learn more methods and procedure to deal with it.
+
+==Notes and References==
+Salter AI, Ivey RG, Kennedy JJ, Voillet V et al. Phosphoproteomic analysis of chimeric antigen receptor signaling reveals kinetic and quantitative differences that affect cell function. Sci Signal 2018 Aug 21;11(544). PMID: 30131370
