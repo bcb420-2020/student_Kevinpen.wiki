@@ -63,6 +63,9 @@ The resulting 23 series looks satisfy requiremet but nothing interesting.
 * Multidimenstional scaling plot on the other hand, showing clear pattern, highlight their difference.
 *Believe latter lecture will provide more tools for analysis.
 
+==Link to repo submission==
+https://github.com/bcb420-2020/student_Kevinpen/blob/master/A1.html
+
 ==Conclusion and outlook==
 *The chosen data set comes from recent experiment using new and popular platform, with high quality design
 *The data treatment already performed with the data used mainstream method, common pipeline, this helps reduce workload for cleaning, normalization etc.
