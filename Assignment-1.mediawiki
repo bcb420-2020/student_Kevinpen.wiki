@@ -64,7 +64,7 @@ The resulting 23 series looks satisfy requiremet but nothing interesting.
 *Believe latter lecture will provide more tools for analysis.
 
 ==Link to repo submission==
-https://github.com/bcb420-2020/student_Kevinpen/blob/master/A1.html
+https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/blob/master/A1.html
 
 ==Conclusion and outlook==
 *The chosen data set comes from recent experiment using new and popular platform, with high quality design
