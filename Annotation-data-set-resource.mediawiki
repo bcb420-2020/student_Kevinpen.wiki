@@ -30,3 +30,6 @@
   8. Gene symbol 
   9. Gene synonyms    
   10. Source of the gene annotation
+
+===Reference===
+Abugessaisa, I., Noguchi S, Hasegawa A, Kondo A, Kawaji H, Carninci P, Kasukawa T. (2019). "refTSS: A Reference Data Set for Human and Mouse Transcription Start Sites." J Mol Biol. doi: 10.1016/j.jmb.2019.04.045.
