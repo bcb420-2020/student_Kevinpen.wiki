@@ -1,0 +1,41 @@
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+==Objective==
+1, To familiar with g:Profile
+2, Complete the assigned gene list enrichment analysis task
+
+==Progress==
+# Operation steps:
+## In g:Profiler webservice, upload the gene list<br>
+## In data sources option select the three sources<br>
+## In "Significance threshold " select "Benjamini-Hochberg FDR"<br> 
+## Run query, three genes FCGR2C,HLA-DQA1,SOD2 matched to multiple ensemble ID, use option: "select the Ensembl IDs with the most GO annotations", rerun query<br>
+
+# Report result to answer question:
+
+##<b>What is the top term returned in each data source?</b>
+### GO:BP, immune response, GO:0006955,  1.085×10-276
+### REAC, Immune System, R-HSA-168256, 8.201×10-189
+### WikiPathways, Allograft Rejection,WP:WP2328, 5.471×10-43
+##<b>How many genes are in each of the above genesets returned? </b>
+###immune response,2286 genes  
+###Immune System 2146 genes  
+###Allograft Rejection 88 gnees
+##<b>How many genes from our query are found in the above genesets?</b>
+###immune response,283 genes  
+###Immune System 221 genes  
+###Allograft Rejection 32 genes
+##<b>Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?</b>
+### The GO:BP term results changed: GO:BP, response to interferon-gamma, GO:0034341,  3.035×10-59
+### REAC result also changed: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell, REAC:R-HSA-198933, 1.016×10-55
+### WikiPathways result stays the same: Allograft Rejection,WP:WP2328, 5.471×10-43
+##<b>Which of the 4 ovarian cancer expression subtypes do you think this list represents?</b>
+### Immunoreactive. Since most of the results indicating the genes are related to immune response or Immunoregulatory interactions
+##<b>Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?</b>
+###In downloaded csv file, TFEC annoted in a lot of pathways, "response to stimulus", "biological_process", "biological regulation", etc.
+###After limited the size of the returned genesets, download the csv again, only one TFEC annoted to pathway "responce to heat".
+
