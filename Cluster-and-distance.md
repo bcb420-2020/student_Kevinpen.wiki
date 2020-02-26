@@ -14,3 +14,6 @@ and the cluster of the dots:
 Dots 1,2,3,4,5 definitely cluster together, and form most closed elements group. But dots 6 and 13, which is the the most close to dot2 or dot4? The cluster has no information.
 
 The distance definition above is most natural Euclidian, for more "unnatural" distances, like the similarity of genes, the situation is more away from intuition, and we can draw less conclusion based on cluster. 
+
+# Reference: 
+The above plots are from "NCSS Statistical Software", link: https://ncss-wpengine.netdna-ssl.com/wp-content/themes/ncss/pdf/Procedures/NCSS/Clustered_Heat_Maps-Double_Dendrograms.pdf
