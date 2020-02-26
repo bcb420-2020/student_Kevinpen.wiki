@@ -1,4 +1,4 @@
-When view microarray or RNA-seq data, we see like alaways heatmap combined with cluster. But actually heatmap could not be clustered, like the one showed in lecture 7, especially not clustered for columns.
+When view microarray or RNA-seq data, we see like alaways heatmap combined with cluster. But actually heatmap could be not clustered, like the one showed in lecture 7, especially not clustered for columns.
 
 The reason to cluster rows or columns is to seek patterns, we need pattern to interprete the biological significance inside gene expression data. when groups genes/samples based on similarity of expression, then patterns can be revealed, for example genes that regulated together, or responce similarly to certain conditions. The task for us is to find these signature like patterns.
 
