@@ -20,7 +20,7 @@ __TOC__
 * [[HW2,g:Profiler]]
 
 == Insights ==
-* [[Why heapmap always clustered?]]
+* [[Why heatmap always clustered?]]
 
 
 
