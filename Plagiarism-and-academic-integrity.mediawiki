@@ -1,0 +1,32 @@
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+==Objective==
+# Understand the importance of academic integrity and how to avoid plagiarism
+# Understand the policy about plagiarism
+# Learn how to reference
+
+==Progress==
+# Understand: The student subimission is for assesment, the achivement should be done on itsown. Student need many material in the learning process, but what submitted must be achived by own effort, any used information sources should be clearly identified to be fairly asssed.
+# Understand: Any contributions should be clearly identified in order for any academic or industry progress, this is also important in future career. 
+# The "<b>Full Disclosure Policy</b>". Means although we are necessarily and encouraged to draw many data and materials from wide range in order to learn and bulid our assignmement on solid foundation, we are obliged to disclose fully the sources of these data and informations, and our effort is not merely compile these transfered knowledge but to master them.
+# How to reference:
+*There are many occasions and different forms to reference the sources, use different statements like:“inspired by…”, “based on…”, “according to …", etc.
+*The formal citation format for paper used is the APA citation format 
+*Alway reference author and context
+*Use text tag in wiki and comments in code for reference
+*use original url
+#What and when to reference
+*Adapted example code need reference
+*Code from other courses
+*Code from this course
+*Code translated from other language
+*Acknowledge of joint contribution
+*Code copied from other sources: classmates, wiki, open source
+# Material from previous courses need reference
+# "adjust result" that not gerenrated from code is a kind of cheating
+==Reference==
+Material from unit of "Plagiarism and academic integrity" course material authored by Boris Steipe, boris.steipe@utoronto.ca. link:https://bcb420-2020.github.io/General_course_prep/plagiarism.html
