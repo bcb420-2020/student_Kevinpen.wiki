@@ -21,7 +21,7 @@ __TOC__
 
 == Insights ==
 * [[Why heatmap always clustered?]]
-
+* [[Cluster and distance]]
 
 
 {{CC-BY}}
