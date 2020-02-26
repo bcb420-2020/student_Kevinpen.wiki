@@ -16,7 +16,8 @@ __TOC__
 * [[ Docker installation and image creation| https://github.com/bcb420-2020/student_Kevinpen/wiki/Docker ]]
 * [[Notes for practice quiz]]
 * [[Assignment 1]]
-* [[Annotation data set resource]]
+* [[HW1,Annotation data set resource]]
+* [[HW2,g:Profiler]]
 
 == Insights ==
 
