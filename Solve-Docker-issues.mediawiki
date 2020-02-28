@@ -20,8 +20,8 @@ __TOC__
  sestatus
  SELinux status:                 disabled
 which is the default status.
-*Then I figured out the "bcb420_course_work" folder was created by the docker run command, not owned by current user(curoiusly, it also not owned by container, and container can't access it).
-*This time I create a folder first: /docker420, and <br>then </br>run:
+*Then I figured out the "bcb420_course_work" folder was created by the docker run command, not owned by current user(curiously, it also not owned by container, and container can't access it).
+*This time I create a folder first: /docker420, and <b>then </b>run:
  sudo docker run --rm -e PASSWORD=bcb420_pass -p 8787:8787 -v "$(pwd)"/docker420:/home/rstudio/projects risserlin/bcb420-base-image
 *Now the container can write file to projects folder, and can read files I put in docker420. Finally!
   
