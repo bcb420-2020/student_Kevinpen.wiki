@@ -1,0 +1,28 @@
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+==Objective==
+#Pull docker image of this course from Docker hub
+#Solve volumn mount issue
+
+==Progress==
+#Tried to pull image multiple times, thanks to Ruth's answer on discussion board and in office hour, succeeded. The final correct command is:
+
+ sudo docker run --rm -e PASSWORD=bcb420_pass -p 8787:8787 -v "$(pwd)"/bcb420_course_work:/home/rstudio/projects risserlin/bcb420-base-image
+#The volume mount issue is:
+* when saving file from the container(to projects folder), report"no such file or directory"
+*Can't save file in my local folder"bcb420_course_work", "premission denied".
+*I searched the problem and thought it was Security-Enhanced Linux(Selinux) issue. From stackflow post: [https://stackoverflow.com/questions/24288616/permission-denied-on-accessing-host-directory-in-docker]
+*But turns out this was not the issue. After install "selinux-policy-default" and check Selinux enforce status,and use command:
+ sestatus
+ SELinux status:                 disabled
+which is the default status.
+*Then I figured out the "bcb420_course_work" folder was created by the docker run command, not owned by current user(curoiusly, it also not owned by container, and container can't access it).
+*This time I create a folder first: /docker420, and <br>then </br>run:
+ sudo docker run --rm -e PASSWORD=bcb420_pass -p 8787:8787 -v "$(pwd)"/docker420:/home/rstudio/projects risserlin/bcb420-base-image
+*Now the container can write file to projects folder, and can read files I put in docker420. Finally!
+  
+
