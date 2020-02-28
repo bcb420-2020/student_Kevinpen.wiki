@@ -6,13 +6,13 @@ __TOC__
 
 ==Objective==
 #Pull docker image of this course from Docker hub
-#Solve volume mount issue
+#Solve volume mounting issue
 
 ==Progress==
 #Tried to pull image multiple times, thanks to Ruth's answer on discussion board and in office hour, succeeded. The final correct command is:
 
  sudo docker run --rm -e PASSWORD=bcb420_pass -p 8787:8787 -v "$(pwd)"/bcb420_course_work:/home/rstudio/projects risserlin/bcb420-base-image
-#The volume mount issue is:
+#The volume mounting issue was:
 * when saving file from the container(to projects folder), report"no such file or directory"
 *Can't save file in my local folder"bcb420_course_work", "premission denied".
 *I searched the problem and thought it was Security-Enhanced Linux(Selinux) issue. From stackflow post: [https://stackoverflow.com/questions/24288616/permission-denied-on-accessing-host-directory-in-docker]
