@@ -18,7 +18,7 @@ __TOC__
 * [[Assignment 1]]
 * [[HW1,Annotation data set resource]]
 * [[HW2,g:Profiler]]
-* [[Solve Docker issue]]
+* [[Solve Docker issues]]
 
 == Insights ==
 * [[Why heatmap always clustered?]]
