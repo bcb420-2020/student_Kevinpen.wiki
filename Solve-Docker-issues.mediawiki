@@ -6,7 +6,7 @@ __TOC__
 
 ==Objective==
 #Pull docker image of this course from Docker hub
-#Solve volumn mount issue
+#Solve volume mount issue
 
 ==Progress==
 #Tried to pull image multiple times, thanks to Ruth's answer on discussion board and in office hour, succeeded. The final correct command is:
