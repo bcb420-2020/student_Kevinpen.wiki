@@ -1,2 +1,29 @@
+{{Vspace}}
 
-Repo Submission link: https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/blob/master/A2.html
+__TOC__
+
+{{Vspace}}
+
+==Link to repo submission==
+https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/blob/master/A2.html
+
+==Objective==
+*Complete assignment 2 according to requiements
+*Go through all usual steps in differential gene analysis, using data obtained from assignment 1
+*Perform thresholded over-representation analysis, interpret result from g:Profiler pathway enrichment data
+*Solve problems related heatmap and docker useage
+*Learn related tools and r packages
+
+==Progress==
+1. The first problem I encounter in the processes is my computer basiclly frozen or crashed when drew heatmap.
+How it resolved:
+* The heatmap need pairewise distance data in order to perform cluster, and the computation load involved is huge. It's in the complexity of squre of the dimension of the data, which is tens of thousand.
+* My computer can't do with so enormous amount of computation( by the way I bought a new computer and it just arrived). The good solution is only take data that are have significant p-value. That's what I did. The heatmap completed fast and contained everything we actually care. Patterns can be clearly seen.
+* Teacher point out data need to be scaled to draw the heatmap, transpose scale then transpose back, to scale by the rows.
+
+2. I also solved the problem of using docker, The process I recorded in other journal entry. I used docker checked the RMD file can correct compile, reading data folder from the volumn directory, also write html compile result in projects folder.   
+
+
+
+==Notes and References==
+Salter AI, Ivey RG, Kennedy JJ, Voillet V et al. Phosphoproteomic analysis of chimeric antigen receptor signaling reveals kinetic and quantitative differences that affect cell function. Sci Signal 2018 Aug 21;11(544). PMID: 30131370
