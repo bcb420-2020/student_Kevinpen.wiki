@@ -20,10 +20,11 @@ __TOC__
 * [[HW2,g:Profiler]]
 * [[Solve Docker issues]]
 * [[Assignment 2]]
+* [[GSEA and MsigDB notes]]
 == Insights ==
 * [[Why heatmap always clustered?]]
 * [[Cluster and distance]]
-
+* 
 
 {{CC-BY}}
 
