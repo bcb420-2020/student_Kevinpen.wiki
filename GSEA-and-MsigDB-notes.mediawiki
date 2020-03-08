@@ -5,6 +5,14 @@ __TOC__
 {{Vspace}}
 
 ==Objective==
+*Learn GSEA and MSigDB concepts, usage
+*Take notes for the progress
+*Record what should be noted for future reference, like url, operation, parameters, etc.
+
 ==Progress==
+*Concepts: most biological analyses reports come down to statistical analysis, select diffenrent tools or methods based on the hypothesis, purpose.
+*Threshold analysis may use Fisher's exact test(usually Fisher's test treat small data sets, but here it can used for large data sets), Non-thresthold analysis use Kolmogorov–Smirnov-like statistic.
+*GSEA hosted database(MSigDB) help with annotation sources.
+
 ==Conclusion and outlook==
 ==Notes and References==
