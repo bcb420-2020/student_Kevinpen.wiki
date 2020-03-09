@@ -21,6 +21,7 @@ __TOC__
 * [[Solve Docker issues]]
 * [[Assignment 2]]
 * [[GSEA and MsigDB notes]]
+* [[HW3,GSEA]]
 == Insights ==
 * [[Why heatmap always clustered?]]
 * [[Cluster and distance]]
