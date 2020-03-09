@@ -20,6 +20,7 @@ __TOC__
 * [[HW2,g:Profiler]]
 * [[Solve Docker issues]]
 * [[Assignment 2]]
+* [[More details on Assignment 2]]
 * [[GSEA and MSigDB notes]]
 * [[HW3,GSEA]]
 == Insights ==
