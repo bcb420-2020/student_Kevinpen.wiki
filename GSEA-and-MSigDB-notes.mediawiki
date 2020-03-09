@@ -16,7 +16,12 @@ __TOC__
 *I used the java stand alone program, GSEA.
 *GSEA accept file format all txt like, or tab-delimited ASCII text files, like gmt file. Ranked list file format (*.rnk).
 *Must use consistant identifier like HGNC gene symbols.
+*By default, gene sets are ordered by normalized enrichment score (NES)
+*The primary result of the gene set enrichment analysis is the enrichment score (ES), which reflects the degree to which a gene set is overrepresented at the top or bottom of a ranked list of genes.
+*The leading edge subset of a gene set is the subset of members that contribute most to the ES.
+*By normalizing the enrichment score, GSEA accounts for differences in gene set size and in correlations between gene sets and the expression dataset
+*MSigDB gene set collection is comprehensive, originally it's collect disease and cancer related data, but now it contains wide range of biological process
+*Useful database need heterogeneity and reduce redunduncy, MSigDB used auotmated tools and manually curated process to maitain its quality.
 
-
-==Conclusion and outlook==
 ==Notes and References==
+Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles,PNAS October 25, 2005 102 (43) 15545-15550; first published September 30, 2005. [https://www.pnas.org/content/102/43/15545]
