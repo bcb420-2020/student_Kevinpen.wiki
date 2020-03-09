@@ -20,7 +20,7 @@ __TOC__
 * [[HW2,g:Profiler]]
 * [[Solve Docker issues]]
 * [[Assignment 2]]
-* [[GSEA and MsigDB notes]]
+* [[GSEA and MSigDB notes]]
 * [[HW3,GSEA]]
 == Insights ==
 * [[Why heatmap always clustered?]]
