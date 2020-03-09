@@ -1,0 +1,35 @@
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+==Sample groups==
+*My data set has  24 columns from 24 samples(3 replicates * 2 time points * 2 samples for CD28/CD3z and control * 2 samples for 4-1BB/CD3z and control).
+*So I have to group the samples according to different standard, do different compare and analyses
+*The first contrast is stimulated vs control, means the chimeric antigen receptor ligation stimulated or resting cells, they must have different expression
+*Two different chimeric antigen receptor types consist of the second contrast, this is one of the purpose of this experiment
+*Different time points( 6 or 24 hours) of test will see different genes expressed
+
+==T-test and MA plot==
+*I put these two together because t-test is for pair of genes or two groups of genes but MA plot can have more broader picture of have genes
+*T-test is simple but already see the significance of the group difference, especially data after normalized. For genes that specially interested before experiment, this is direct approach.
+
+==MDS plot==
+* I have done three kinds of compare using MDS visualization: Stimulated vs control, two CAR types compare, time points compare
+*The benefit of MDS is it visualize data sample groups distance directly, use different combination of factor then see from different angles
+
+==P-values==
+*I used three different models to calculate p-values based on the pre-designed experiment samples and my sample group methods.
+*All model generate significant result, meaning the experiment successfully captured some interesting perspective. Especially the stimulate vs control model and time points model, the latter is a combination of group creteria.
+
+==Heatmap==
+*I also produced three heatmaps, to find patterns in the expession profile
+*Different heatmap put different colummns side by side in contrast, the first heatmap used cluster on both rows and collumns, but the other two heatmap did'nt use cluster on columns, use manually picked column orders
+*The reason that did'nt use cluster is in first heatmap cluster already shown clustered columns have clear pattern, and the pattern coincide with sitimulate vs control group. The question was then how would be the pattern looks like when put the two CAR types or two time points columns side by side, turns out the pattern either clear or more subtle, but both are interesting
+
+==Threshold overepresenting analysis==
+*With the result significant in previous steps, the upregulated genes and downregulated genes result is not suprising
+
+==g:Profiler annotation==
+The process ran as leraned steps smoothly and generate resulting biological processes and pathways that are highly expected and support the cliams in the original paper.   
