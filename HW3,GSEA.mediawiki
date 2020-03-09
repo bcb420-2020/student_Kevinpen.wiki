@@ -1,0 +1,46 @@
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+==Objective==
+*Learn GSEA and do homework 3
+
+==Progress==
+* Downloaded mesenchymal vs immuno rank file. [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk]
+* Downloaded baderlab geneset . [http://download.baderlab.org/EM_Genesets/February_01_2020/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt]
+*Used GSEA stand alone program
+*In GSEA program home, load two files, below is load file success record:
+
+ Done initing things while splashing
+ 81877    [INFO  ] - Begun importing: GeneSetMatrix from: Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt
+ 82534    [INFO  ] - Loaded file: E:\420\data\Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt
+ 82534    [INFO  ] - Loading ... 1 files
+
+ Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt
+
+ Files loaded successfully: 1 / 1
+ There were NO errors
+ 88274    [INFO  ] - Begun importing: Dataset from: mesenchymal vs immuno rank.txt
+ 88407    [INFO  ] - Loaded file: E:\420\data\mesenchymal vs immuno rank.txt
+ 88407    [INFO  ] - Loading ... 1 files
+
+ mesenchymal vs immuno rank.txt
+
+ Files loaded successfully: 1 / 1
+ There were NO errors
+ 
+* Go to GSEA Preranked
+* Select "Gene set database", the just loaded  "Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt"
+* Select 1000 permutation, no collaps, max size 200, min size 15.
+* But "Ranked list" can't select, not working
+* Without "Ranked list " selection, the program refuse to run. GSEA reports show "invalid param(s)".
+
+==Conclusion and outlook==
+*GSEA program has bug
+*My desktop computer system win 10
+*My laptop ubuntu 18, install unsuccessful
+*Hope GSEA team can address this issue
+==Notes and References==
+GSEA user guide. [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html]
