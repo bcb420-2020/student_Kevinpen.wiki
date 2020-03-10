@@ -37,10 +37,28 @@ __TOC__
 * But "Ranked list" can't select, not working
 * Without "Ranked list " selection, the program refuse to run. GSEA reports show "invalid param(s)".
 
+Update: Tried for linux version and it's working, the "Ranked list" automatically showing the loaded file. Spend more than 10 minutes for running with success.
+
+==Answer Inteprete questions==
+* Explain the reasons for using each of the above parameters
+max size = 200, min size = 15 : The max =200 is  for GSEA to better normalize as it is not able to normalize extremely large datasets, also for running faster. The min=15, is for to avoid GSEA normalizing extremely small datasets.
+gene set permutation = 1000: Permutation number needs to be large enough for generate stable permutaion results, 1000 is the default, stable enough in general.
+
+*What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?
+Mesenchymal sub type:
+HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+#pvalue = 0.000, ES = 0.86, NES =2.61 and FDR = 0.0
+#How many genes in its leading edge: 193
+#top gene associated with this geneset: FBN1
+Immunoreactive subtype:
+HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+#pvalue = 0.000, ES = -0.86, NES = -2.98 and FDR = 0.0
+#How many genes in its leading edge: 94
+#top gene associated with this geneset: PROCR
 ==Conclusion and outlook==
 *GSEA program has bug
 *My desktop computer system win 10
-*My laptop ubuntu 18, install unsuccessful
+*My laptop ubuntu 18, install unsuccessful( Update: tried second time and it's working)
 *Hope GSEA team can address this issue
 ==Notes and References==
 GSEA user guide. [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html]
