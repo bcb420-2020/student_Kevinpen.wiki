@@ -12,6 +12,7 @@ __TOC__
 ==Progress==
 *Concepts: most biological analyses reports come down to statistical analysis, select different tools or methods based on the hypothesis, purpose. Used to decide siginificance of the results.
 *Threshold analysis may use Fisher's exact test(usually Fisher's test treat small data sets, but here it can used for large data sets), Non-thresthold analysis use Kolmogorov–Smirnov-like statistic.
+*(Edit: gene-level vs pathway-level statistics.)
 *GSEA hosted database(MSigDB) help with annotation sources.
 *I used the java stand alone program, GSEA.
 *GSEA accept file format all txt like, or tab-delimited ASCII text files, like gmt file. Ranked list file format (*.rnk).
