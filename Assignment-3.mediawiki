@@ -15,7 +15,7 @@ https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/b
 
 ==Progress==
 ===Enrichment analysis===
-*Although GSEA document says [http://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Using_RNA-seq_Datasets_with_GSEA] "we now recommend the normalized counts procedure", This assignment requires we use ranked gene list as input for GSEA. As my sample data have control group and two groups of CAR (chimeric antigen receptors) samples, I'm considering use three rank file to do the analysis. Then I will have three groups of enrichment data, this will greatly increase my workload. Whether this is meaningful, I'll see.
+*Although GSEA document says [http://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Using_RNA-seq_Datasets_with_GSEA] "we now recommend the normalized counts procedure", This assignment requires we use ranked gene list as input for GSEA. As my sample data have control group and two groups of CAR (chimeric antigen receptors) samples, I'm considering use three rank file to do the analysis. Then I will have three groups of enrichment data, this will greatly increase my workload. Whether this is meaningful, I'll see. Edit: If I only contrast stimulated vs control fold change, its already satisfy the requirement of the assignment, but if I contrast two CAR groups than maybe will find more interesting enrichment or pathway that consistent with some papers. 
 *To include previous file as child file, just add: {r test-main, child = 'child.Rmd'} in the main file.
 
 ==Reference==
