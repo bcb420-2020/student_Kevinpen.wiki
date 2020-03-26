@@ -10,10 +10,12 @@ https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/b
 ==Objective==
 *Complete assignment 3 according to requiements
 *Go through all usual steps in enrichment analysis, using data obtained from assignment 1
-*Performpathway analysis and visualization, enrichment map, pos analysis; , interpret result
+*Perform pathway analysis and visualization, enrichment map, pos analysis; , interpret result
 *Learn tools like GSEA, Cytoscape and enrichement map app
 
 ==Progress==
+===Enrichment analysis===
+*Although GSEA document says [http://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Using_RNA-seq_Datasets_with_GSEA] "we now recommend the normalized counts procedure", This assignment requires we use ranked gene list as input for GSEA. As my sample data have control group and two groups of CAR (chimeric antigen receptors) samples, I'm considering use three rank file to do the analysis. Then I will have three groups of enrichment data, this will greatly increase my workload. Whether this is meaningful, I'll see.
 
 
 ==Reference==
