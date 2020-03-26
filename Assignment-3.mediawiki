@@ -21,6 +21,7 @@ https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/b
 *Tried use Bader lab database and GSEA hallmark, top hits a lot of overlap
 *Tried use Bader lab data result for leading edge analysis, report error(gene set not found...), use MsigDB result success.
 *Succesfully built enrichment map with GSEA result 
+===Enrichment Map===
 
 ==Reference==
 1, Merico D, Isserlin R, Stueker O, Emili A, Bader GD (2010) Enrichment Map: A Network-Based Method for Gene-Set Enrichment Visualization and Interpretation. PLoS ONE 5(11): e13984. https://doi.org/10.1371/journal.pone.0013984
