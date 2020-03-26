@@ -23,6 +23,7 @@ __TOC__
 * [[More details on Assignment 2]]
 * [[GSEA and MSigDB notes]]
 * [[HW3,GSEA]]
+* [[Assignment 3]]
 == Insights ==
 * [[Why heatmap always clustered?]]
 * [[Cluster and distance]]
