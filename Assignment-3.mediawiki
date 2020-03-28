@@ -29,3 +29,7 @@ https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/b
 1, Merico D, Isserlin R, Stueker O, Emili A, Bader GD (2010) Enrichment Map: A Network-Based Method for Gene-Set Enrichment Visualization and Interpretation. PLoS ONE 5(11): e13984. https://doi.org/10.1371/journal.pone.0013984
 
 2, Merico D., Isserlin R., Bader G.D. (2011) Visualizing Gene-Set Enrichment Results Using the Cytoscape Plug-in Enrichment Map. In: Cagney G., Emili A. (eds) Network Biology. Methods in Molecular Biology (Methods and Protocols), vol 781. Humana Press
+
+3, Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles
+Aravind Subramanian, Pablo Tamayo, Vamsi K. Mootha, Sayan Mukherjee, Benjamin L. Ebert, Michael A. Gillette, Amanda Paulovich, Scott L. Pomeroy, Todd R. Golub, Eric S. Lander, Jill P. Mesirov
+Proceedings of the National Academy of Sciences Oct 2005, 102 (43) 15545-15550; DOI: 10.1073/pnas.0506580102
