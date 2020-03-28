@@ -48,12 +48,12 @@ gene set permutation = 1000: Permutation number needs to be large enough for gen
 Mesenchymal sub type:
 HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 #pvalue = 0.000, ES = 0.86, NES =2.61 and FDR = 0.0
-#How many genes in its leading edge: 193. Edit: wrong, 193 is the size of the gene set, genes in leading edge should be all gene before the max ES, so the number is 1024
+#How many genes in its leading edge: 193. Update: the correct answer is the number of genes marked as "yes' for core enrichment: 110
 #top gene associated with this geneset: FBN1
 Immunoreactive subtype:
 HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
 #pvalue = 0.000, ES = -0.86, NES = -2.98 and FDR = 0.0
-#How many genes in its leading edge: 94.Edit:Wrong, but the correct number unclear,GSEA documents very confusing.
+#How many genes in its leading edge: 94. Update: the correct answer is the number of genes marked as "yes' for core enrichment: 68
 #top gene associated with this geneset: PROCR
 ==Conclusion and outlook==
 *GSEA program has bug
