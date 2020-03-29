@@ -9,7 +9,7 @@ https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/b
 
 ==Objective==
 *Complete assignment 3 according to requiements
-*Go through all usual steps in enrichment analysis, using data obtained from assignment 1
+*Go through all usual steps in enrichment analysis, using data obtained from assignment 1 and 2
 *Perform pathway analysis and visualization, enrichment map, pos analysis; , interpret result
 *Learn tools like GSEA, Cytoscape and enrichement map app
 
