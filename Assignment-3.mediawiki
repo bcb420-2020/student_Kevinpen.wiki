@@ -24,6 +24,10 @@ https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/b
 *Tried use Bader lab data result for leading edge analysis, report error(gene set not found...), use MsigDB result success.
 *Succesfully built enrichment map with GSEA result 
 ===Enrichment Map===
+*I tried many times of with Preranked GSEA reaults to see if the map is interesting or satisfy requirements
+*I tried standard GSEA with same genesets but the results are useless for building map, FDR very high, non of the nodes pass 0.25 threshold. I tried "log2_ratio of classes" and "Signal2Noise" metric for ranking, both similar in terms of FDR.
+
+
 
 ==Reference==
 
