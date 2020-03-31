@@ -28,7 +28,7 @@ https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/b
 *I tried standard GSEA with same genesets but the results are useless for building map, FDR very high, non of the nodes pass 0.25 threshold. I tried "log2_ratio of classes" and "Signal2Noise" metric for ranking, both similar in terms of FDR.
 *Used the key word "T cells" to select a subset of the network I care, turns out it's better than use "T cell"
 ==Post analysis==
-*Used transcription factor NFAT and FOXO4, which are known to be related to T cell and the experiment. 
+*Used transcription factor NFAT and FOXO4, which are known to be related to T cell and the experiment. If don't choose subset of the data in advance then computation slow and extreamly hard to use.
 
 
 ==Reference==
