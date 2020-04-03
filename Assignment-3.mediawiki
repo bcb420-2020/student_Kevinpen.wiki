@@ -5,7 +5,7 @@ __TOC__
 {{Vspace}}
 
 ==Link to repo submission==
-https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/blob/master/A3.html
+https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_Kevinpen/blob/master/A3_GangPeng.html
 
 ==Objective==
 *Complete assignment 3 according to requiements
