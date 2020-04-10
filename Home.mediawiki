@@ -27,7 +27,7 @@ __TOC__
 == Insights ==
 * [[Why heatmap always clustered?]]
 * [[Cluster and distance]]
-* 
+* [[Enrichment Map, a map guide through the data jungle]]
 
 {{CC-BY}}
 
