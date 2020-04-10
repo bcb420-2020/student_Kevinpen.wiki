@@ -21,3 +21,6 @@ This is after autoannotate and manual work:
 ![](https://github.com/Kevinpen/student_Kevinpen/blob/master/image/Enrichment%20Map2.png)
 
 That' s really help for understanding.
+
+Reference:
+Merico D, Isserlin R, Stueker O, Emili A, Bader GD (2010) Enrichment Map: A Network-Based Method for Gene-Set Enrichment Visualization and Interpretation. PLoS ONE 5(11): e13984. https://doi.org/10.1371/journal.pone.0013984
